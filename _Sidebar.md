@@ -1,2 +1,1 @@
-### 安装
-[Hoshino版本](hsn)  [Nonebot v2 版本](nb2)  [常见问题](/problems)
+![Hoshino](https://img.shields.io/badge/%E5%AE%89%E8%A3%85-Hoshino-ca7aff?style=for-the-badge)  ![Nonebot v2](https://img.shields.io/badge/%E5%AE%89%E8%A3%85-Nonebot2-9cf?style=for-the-badge)
