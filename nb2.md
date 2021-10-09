@@ -1,4 +1,5 @@
-## 安装 `Ubuntu`
+## 依赖安装
+### Ubuntu
 1. 更新系统依赖
     ```
     sudo apt-get update
@@ -10,7 +11,11 @@
     apt-get install git screen python3 # 阿里云或腾讯云可以不需要安装python3，自带
     ```
 
-3. 安装nonebot2 (及依赖)
+### Windows
+1. 咕咕咕
+
+## 正式安装
+1. 安装nonebot2 (及依赖)
     ```
     pip3 install nb-cli pillow \
     requests \
@@ -18,7 +23,7 @@
     nonebot-plugin-apscheduler
     ```
 
-4. 创建nonebot项目
+2. 创建nonebot项目
 
     `nb create # 按如下所示`
 
@@ -39,13 +44,13 @@
     注：上下移动选择框，空格选中，回车确认
     ```
 
-5. 安装GenshinImpact_Bot
+3. 安装GenshinImpact_Bot
     ```
     cd GS_bot # 刚才创建的目录
     git clone -b nonebot2 https://github.com/H-K-Y/Genshin_Impact_bot.git
     ```
 
-6. 编辑启动文件
+4. 编辑启动文件
 **注：这里推荐使用更简单的nano编辑器** `nano bot.py`
 在里面加入如下代码
     ```
@@ -53,7 +58,7 @@
     ```
     ![image.png](https://i.loli.net/2021/09/14/wVMAUjsqazpECf1.png#vwid=506&vhei=161)
 
-7. 下载go-cqhttp
+5. 下载go-cqhttp
     ```
     cd ~
     wget https://github.com/Mrs4s/go-cqhttp/releases/download/v0.9.40-fix5/go-cqhttp_0.9.40-fix5_linux_amd64.deb
@@ -62,7 +67,7 @@
     go-cqhttp # 输入数字 3，回车
     ```
 
-    8. 配置go-cqhttp
+6. 配置go-cqhttp
     ```
     nano config.hjson
     ```
@@ -78,12 +83,11 @@
     **注：** 这里仅包含需要修改的项目，而非仅需保留这些内容。
     按`Ctrl`+`S`保存，然后`Ctrl`+`X`退出编辑
 
-9. 配置bot
+7. 配置bot
     ```
     nano ~/GS_bot/.env.dev
     ```
-
-按如下方式修改：
+    按如下方式修改：
 
     ```
     HOST=0.0.0.0  # 配置 NoneBot 监听的 IP/主机名
@@ -97,7 +101,7 @@
     >
     > NICKNAME填写后，发送`xxx 操作`等同于直接@机器人（例如抽卡功能需要@机器人，而添加nickname之后可以直接发送`派蒙 原之井`这样来触发命令
 
-10. 运行
+8. 运行
     **go-cqhttp部分**
     ```
     cd ~/qq #放置配置文件的目录
