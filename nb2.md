@@ -1,4 +1,4 @@
-### 安装 [Ubuntu]
+## 安装 `Ubuntu`
 1. 更新系统依赖
     ```
     sudo apt-get update
