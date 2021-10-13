@@ -94,7 +94,7 @@
     PORT=8080  # 配置 NoneBot 监听的端口
     SUPERUSERS=["123456"]  # 配置 NoneBot 超级用户
     NICKNAME=["bot", "派蒙"]  # 配置机器人的昵称
-    COMMAND_START=["/", "."]  # 配置命令起始字符
+    COMMAND_START=["/", ""]  # 配置命令起始字符
     ```
 
     > 其中，**HOST**和**PORT**可以不用修改，而修改的话则应对应前面go-cqhttp中的配置
