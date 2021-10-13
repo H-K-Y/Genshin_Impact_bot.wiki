@@ -1,4 +1,4 @@
-Welcome to the Genshin_Impact_bot wiki!
+欢迎访问 Genshin_Impact_bot wiki!
 
 Wiki 编辑进度:
 
