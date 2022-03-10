@@ -1,6 +1,7 @@
 1. 安装[HoshinoBot](https://github.com/Ice-Cirno/HoshinoBot)。
 
-   一键安装脚本：[pcrbot/hoshino-installer](https://github.com/pcrbot/hoshino-installer)
+   1. 一键安装脚本：[pcrbot/hoshino-installer](https://github.com/pcrbot/hoshino-installer) (**不建议使用**)
+   2. ` git clone https://github.com/Ice-Cirno/HoshinoBot `
 
    > **config.py**文件有插件的常用配置，你可以根据自己的情况修改
 
